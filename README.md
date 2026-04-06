@@ -26,11 +26,10 @@ MCA student at IGIT Sarang, passionate about building real-world backend systems
 
 ## 📊 GitHub & LeetCode Stats
 
-![](https://leetcode-stats.vercel.app/api?username=YOUR_USERNAME&theme=dark)
+![](https://leetcode-stats.vercel.app/api?username=abhishek1463&theme=dark)
 
 ![](https://github-readme-stats.vercel.app/api?username=abhishekkumarsahu345&theme=dark)
 ![](https://nirzak-streak-stats.vercel.app/?user=abhishekkumarsahu345&theme=dark)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekkumarsahu345&layout=compact&theme=dark)
-
 ---
 [![](https://visitcount.itsvg.in/api?id=abhishekkumarsahu345&icon=0&color=0)](https://visitcount.itsvg.in)
